@@ -151,7 +151,7 @@ analytics:
   google:
     tracking_id          :
   goatcounter:
-    code                 : # the "yourcode" in yourcode.goatcounter.com; tracking stays off while blank
+    code                 : "tarokatayama" # the "yourcode" in yourcode.goatcounter.com; tracking stays off while blank
 
 
 # Reading Files
